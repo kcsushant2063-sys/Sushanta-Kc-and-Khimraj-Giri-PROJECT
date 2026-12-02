@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yomari – specialty coffee, Himalayan-inspired tea and fresh bakes in the heart of London. Order ahead or book a table.">
+  <meta name="theme-color" content="#003893">
+  <title>Yomari | Coffee, Tea &amp; Bakes in London</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="promo" id="promo"><div class="container"><span>☕ Free biscotti with every order over £10 · Order ahead for pickup</span><button type="button" id="promo-close" aria-label="Dismiss announcement">×</button></div></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="40" height="40"><span class="logo-text">Yomari</span> <img class="flag" src="img/nepal-flag.svg" alt="Nepal flag" width="28" height="34"></a>
+      <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="booking.html">Book a Table</a></li>
+          <li><a href="about.html">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false">🌙<span class="theme-label"> Dark</span></button>
+        <button class="icon-btn cart-btn" id="cart-btn" type="button" aria-label="Open order, 0 items" aria-haspopup="dialog">🛍️<span class="cart-label"> Order</span><span class="cart-count" id="cart-count">0</span></button>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow" id="greeting">Welcome</span>
+          <h1 id="hero-title">Slow mornings, <em>honest</em> coffee.</h1>
+          <p class="lead">Specialty coffee, authentic Nepali dishes &amp; Himalayan chai, made with care by a small team who love hospitality.</p>
+          <div class="hero-cta">
+            <a class="btn btn-accent" href="menu.html">Order ahead</a>
+            <a class="btn btn-light" href="booking.html">Reserve a table</a>
+          </div>
+          <p class="status-pill closed" id="open-status" role="status"><span class="status-dot" aria-hidden="true"></span><span class="status-text">Checking opening hours…</span></p>
+        </div>
+        <div class="hero-art">
+          <img src="img/hero.jpg" alt="Flat-lay of a heart-topped flat white, a matcha latte, spiced chai and a golden croissant on a wooden table" width="1400" height="900">
+          <div class="steam" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="hero-badge"><span class="big" aria-hidden="true">🏔️</span><div><strong>Nepali chai</strong><small>Family recipe, daily</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="dalbhat-title" style="padding:4rem 0;background:var(--surface-2)">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Taste of Nepal</span>
+            <h2 class="section-title" id="dalbhat-title">Dal Bhat Tarkari — our national comfort</h2>
+            <p class="section-sub">The heart of every Nepali table: steamed rice, lentil soup and seasonal vegetables, shared with family and friends under the national flag.</p>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center;margin-top:1.5rem">
+          <figure style="margin:0;position:relative">
+            <img class="reveal" src="img/dal-bhat-people.jpg" alt="Traditional Nepali dal bhat tarkari thali with rice, lentils, vegetables, yogurt and papad" loading="lazy" style="width:100%;border-radius:20px;box-shadow:var(--shadow)">
+            <img src="img/nepal-flag.svg" alt="Nepal flag" width="48" height="58" style="position:absolute;top:16px;right:16px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))">
+          </figure>
+          <div>
+            <img class="reveal" src="img/thakali-thali.jpg" alt="Thakali-style Nepali meal with meat curry, dal, rice and papad" loading="lazy" style="width:100%;border-radius:20px;box-shadow:var(--shadow);margin-bottom:1.2rem">
+            <p>At Yomari we serve authentic <strong>Dal Bhat Tarkari</strong> every day — the same plate that brings Nepali families together. Come share it with us, flag and all.</p>
+            <a class="btn btn-accent" href="menu.html#food" style="margin-top:.8rem;display:inline-flex">Order Dal Bhat</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="cat-strip" aria-labelledby="cat-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="cat-title">Browse by category</h2>
+        <div class="cat-row">
+          <a class="cat-tile reveal" href="menu.html#coffee"><img src="img/flat-white.jpg" alt="" loading="lazy">Coffee</a>
+          <a class="cat-tile reveal" href="menu.html#tea"><img src="img/masala-chai.jpg" alt="" loading="lazy">Tea &amp; Chocolate</a>
+          <a class="cat-tile reveal" href="menu.html#bakery"><img src="img/croissant.jpg" alt="" loading="lazy">Bakery</a>
+          <a class="cat-tile reveal" href="menu.html#food"><img src="img/momo.jpg" alt="" loading="lazy">Food</a>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="fav-title">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Crowd pleasers</span><h2 class="section-title" id="fav-title">Our customers' favourites</h2></div>
+          <div class="carousel-controls"><button class="round-btn" id="car-prev" type="button" aria-label="Scroll favourites left">←</button><button class="round-btn" id="car-next" type="button" aria-label="Scroll favourites right">→</button></div>
+        </div>
+        <div class="carousel-wrap"><div class="carousel" id="featured" tabindex="0" aria-label="Favourite items, scrollable"></div></div>
+        <p style="text-align:center;margin-top:.5rem"><a class="link-arrow" href="menu.html">See the full menu →</a></p>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="special-title">
+      <div class="container split">
+        <div class="reveal">
+          <span class="eyebrow">Today's special · <span id="special-day">Today</span></span>
+          <h2 class="section-title" id="special-title">Something a little extra, every day.</h2>
+          <p class="section-sub" id="special-text" style="font-size:1.2rem;margin-bottom:1.2rem"></p>
+          <ul class="checklist"><li>Order ahead and skip the queue</li><li>Bring your own cup for 20p off</li><li>Free biscotti when you spend £10+</li></ul>
+          <a class="btn btn-accent" href="menu.html">Start your order</a>
+        </div>
+        <img class="reveal" src="img/interior.jpg" alt="Illustration of the Yomari interior with arched windows, pendant lamps and an espresso machine" loading="lazy" width="1200" height="800">
+      </div>
+    </section>
+
+    <section aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Why Yomari</span><h2 class="section-title" id="why-title">Made with care, served with warmth</h2></div></div>
+        <div class="features">
+          <article class="card feature reveal"><div class="ico" aria-hidden="true">🌱</div><h3>Ethically sourced</h3><p>Beans from small farms we know by name, roasted in small batches every week.</p></article>
+          <article class="card feature reveal"><div class="ico" aria-hidden="true">🥐</div><h3>Baked daily</h3><p>Croissants, loaves and vegan treats come out of the oven before we open the doors.</p></article>
+          <article class="card feature reveal"><div class="ico" aria-hidden="true">🫖</div><h3>Chai like home</h3><p>Our masala chai follows a family recipe from Nepal, simmered slowly with fresh spices.</p></article>
+          <article class="card feature reveal"><div class="ico" aria-hidden="true">♻️</div><h3>Kind to the planet</h3><p>Compostable packaging and a discount when you bring your own cup.</p></article>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="band" aria-label="Yomari in numbers">
+      <div class="container stats">
+        <div class="stat"><strong data-to="12000" data-suffix="+">0</strong>cups served a month</div>
+        <div class="stat"><strong data-to="17">0</strong>items on the menu</div>
+        <div class="stat"><strong data-to="4" data-suffix=".9★">0</strong>average rating</div>
+        <div class="stat"><strong data-to="100" data-suffix="%">0</strong>compostable cups</div>
+      </div>
+    </section>
+
+    <section aria-labelledby="quotes-title">
+      <div class="container">
+        <div class="section-head" style="justify-content:center;text-align:center"><div><span class="eyebrow">Kind words</span><h2 class="section-title" id="quotes-title">What our regulars say</h2></div></div>
+        <div id="quotes">
+          <div class="quote-box">
+            <figure class="quote" style="margin:0"><p class="stars" aria-label="5 out of 5 stars">★★★★★</p><blockquote style="margin:0"><p>"The masala chai tastes exactly like my grandmother's. I'm here every morning before lectures."</p></blockquote><figcaption><cite>Aarav, Computing student</cite></figcaption></figure>
+            <figure class="quote" style="margin:0"><p class="stars" aria-label="5 out of 5 stars">★★★★★</p><blockquote style="margin:0"><p>"Best flat white in Wapping, and the croissants are unreal. Cosy place to study."</p></blockquote><figcaption><cite>Priya, London</cite></figcaption></figure>
+            <figure class="quote" style="margin:0"><p class="stars" aria-label="5 out of 5 stars">★★★★★</p><blockquote style="margin:0"><p>"The momos are a must. Friendly team, and ordering ahead saves me so much time."</p></blockquote><figcaption><cite>Sam, Regular</cite></figcaption></figure>
+          </div>
+          <div class="dots" id="quote-dots" role="group" aria-label="Choose a review"></div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="hours-title" style="padding-top:0">
+      <div class="container split">
+        <div class="card hours-card reveal">
+          <h2 id="hours-title" style="font-size:1.6rem">Opening hours</h2>
+          <table class="hours-table" id="hours-table">
+            <caption class="visually-hidden">Opening hours by day</caption>
+            <thead class="visually-hidden"><tr><th scope="col">Day</th><th scope="col">Hours</th></tr></thead>
+            <tbody>
+              <tr data-day="1"><th scope="row">Monday</th><td>08:00 – 18:00</td></tr>
+              <tr data-day="2"><th scope="row">Tuesday</th><td>08:00 – 18:00</td></tr>
+              <tr data-day="3"><th scope="row">Wednesday</th><td>08:00 – 18:00</td></tr>
+              <tr data-day="4"><th scope="row">Thursday</th><td>08:00 – 21:00</td></tr>
+              <tr data-day="5"><th scope="row">Friday</th><td>08:00 – 21:00</td></tr>
+              <tr data-day="6"><th scope="row">Saturday</th><td>09:00 – 21:00</td></tr>
+              <tr data-day="0"><th scope="row">Sunday</th><td>09:00 – 17:00</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="reveal">
+          <span class="eyebrow">Fresh from the counter</span>
+          <h2 class="section-title">A little taste of what's on</h2>
+          <div class="gallery" style="margin-top:1.4rem">
+            <a href="menu.html#coffee" aria-label="Coffee"><img src="img/cappuccino.jpg" alt="" loading="lazy"></a>
+            <a href="menu.html#bakery" aria-label="Bakery"><img src="img/cinnamon-roll.jpg" alt="" loading="lazy"></a>
+            <a href="menu.html#tea" aria-label="Tea"><img src="img/matcha.jpg" alt="" loading="lazy"></a>
+            <a href="menu.html#bakery" aria-label="Muffins"><img src="img/muffin.jpg" alt="" loading="lazy"></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band news" aria-labelledby="news-title">
+      <div class="container">
+        <span class="eyebrow">Yomari Club</span>
+        <h2 class="section-title" id="news-title">Join the club, get a free cookie</h2>
+        <p class="section-sub" style="margin-inline:auto">Seasonal drinks, early access to specials and the occasional treat. No spam, ever.</p>
+        <form class="news-form" id="news-form" novalidate>
+          <label class="visually-hidden" for="news-email">Email address</label>
+          <input type="email" id="news-email" placeholder="you@example.com" autocomplete="email" required>
+          <button class="btn btn-accent" type="submit">Join now</button>
+        </form>
+        <p class="news-msg" id="news-msg" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html" style="color:inherit"><img src="img/logo.svg" alt="" width="40" height="40"><span class="logo-text">Yomari</span> <img class="flag" src="img/nepal-flag.svg" alt="Nepal flag" width="24" height="30"></a>
+          <p style="margin-top:1rem;max-width:34ch">Specialty coffee, authentic Nepali food &amp; Himalayan chai in the heart of London.</p>
+          <div class="socials" aria-label="Social media (demo links)"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="TikTok">TT</a></div>
+        </div>
+        <div><h2>Explore</h2><ul><li><a href="menu.html">Menu</a></li><li><a href="booking.html">Book a table</a></li><li><a href="about.html">Our story</a></li><li><a href="about.html#faq">FAQs</a></li></ul></div>
+        <div><h2>Menu</h2><ul><li><a href="menu.html#coffee">Coffee</a></li><li><a href="menu.html#tea">Tea &amp; Chocolate</a></li><li><a href="menu.html#bakery">Bakery</a></li><li><a href="menu.html#food">Food</a></li></ul></div>
+        <div><h2>Visit</h2><address style="font-style:normal"><p>14 St Katharine's Way<br>London E1W 1UN</p><p><a href="tel:+442890000000">020 7946 0000</a><br><a href="mailto:hello@yomari.example">hello@yomari.example</a></p></address></div>
+      </div>
+      <p class="legal">&copy; <span id="year">2026</span> Yomari. A fictional business created for a university coursework project. Illustrations are original artwork.</p>
+    </div>
+  </footer>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
